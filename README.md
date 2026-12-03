@@ -1,55 +1,53 @@
 
 <!--
-╔══════════════════════════════════════════════════════════╗
-║              ISAAR UL QASMI - GITHUB PROFILE             ║
-║                    PREMIUM EDITION                       ║
-╚══════════════════════════════════════════════════════════╝
-
+ISAAR UL QASMI | GITHUB PROFILE README
+Theme: Midnight Black / Electric Purple / Violet
 GitHub Username: iam-isaar
-Theme: Midnight Black / Electric Blue / Cyan
 -->
 
-<!-- ===================== HERO SECTION ===================== -->
+<!-- HERO SECTION -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&text=ISAAR%20UL%20QASMI&fontSize=58&fontColor=FFFFFF&stroke=38BDF8&strokeWidth=2&animation=fadeIn&color=0:020617,40:172554,100:0891B2" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&text=ISAAR%20UL%20QASMI&fontSize=58&fontColor=FFFFFF&stroke=A855F7&strokeWidth=2&animation=fadeIn&color=0:080711,40:2E1065,100:7B2FF7" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=FULL-STACK+DEVELOPER;WEB+%26+MOBILE+APPLICATION+DEVELOPER;PHP+%7C+LARAVEL+%7C+JAVASCRIPT;CREATING+DIGITAL+EXPERIENCES;INNOVATE.+DEVELOP.+INSPIRE." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=750&lines=FULL+STACK+WEB+DEVELOPER;WEB+%26+MOBILE+APPLICATION+DEVELOPER;HTML+%7C+CSS+%7C+JAVASCRIPT;PHP+%7C+MYSQL+%7C+WORDPRESS;TURNING+IDEAS+INTO+DIGITAL+REALITY;CODE.+CREATE.+INNOVATE." />
 
 <br/><br/>
 
 <a href="https://github.com/iam-isaar">
-<img src="https://komarev.com/ghpvc/?username=iam-isaar&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=iam-isaar&style=for-the-badge&color=7B2FF7&label=PROFILE+VIEWS" alt="Profile Views"/>
 </a>
 <a href="https://github.com/iam-isaar?tab=followers">
-<img src="https://img.shields.io/github/followers/iam-isaar?style=for-the-badge&color=1D4ED8&label=FOLLOWERS" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/iam-isaar?style=for-the-badge&color=A855F7&label=FOLLOWERS" alt="Followers"/>
 </a>
 <a href="https://github.com/iam-isaar?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Repositories"/>
+<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-080711?style=for-the-badge&logo=github&logoColor=C084FC" alt="Projects"/>
 </a>
 
 <br/><br/>
 
 ### `Code is my craft. Innovation is my passion.`
 
-<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:1D4ED8,100:06B6D4&height=3" />
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080711,50:7B2FF7,100:C084FC&height=3" />
 
 </div>
 
-<!-- ===================== ABOUT ME ===================== -->
+---
 
-<h2 align="center">◈ ABOUT ME</h2>
+<!-- ABOUT ME -->
+
+<h2 align="center">✦ ABOUT ME</h2>
 
 <div align="center">
 
 ### Hello World! I'm Isaar Ul Qasmi 👋
 
-**Full-Stack Developer | Web Developer | Mobile Application Developer**
+**Full Stack Web Developer | Mobile Application Developer**
 
-I transform ideas into elegant, functional, and impactful digital solutions.
+Turning ideas into modern, responsive, and functional digital experiences.
 
 </div>
 
@@ -59,27 +57,29 @@ I transform ideas into elegant, functional, and impactful digital solutions.
 
 ### 👨‍💻 My Developer Journey
 
-I'm a passionate developer who enjoys creating modern web applications, exploring mobile technologies, and solving real-world problems through code.
+I'm a BS Information Technology student and developer passionate about building modern websites, database-driven applications, and practical digital solutions.
 
-I love writing clean code, developing practical solutions, and continuously improving my technical skills.
+I enjoy transforming ideas into functional products through clean code, creative design, and continuous learning.
 
 ### 🎯 My Focus
 
-- 💻 Full-Stack Web Development
-- 🌐 Modern Website Development
+- 💻 Full Stack Web Development
+- 🌐 Responsive Website Development
 - 📱 Mobile Application Development
-- ⚙️ Backend Development
-- 🗄️ Database Management
-- 🚀 Building Digital Solutions
+- ⚙️ PHP & MySQL Development
+- 🛒 E-Commerce Website Development
+- 📊 Admin Dashboard Development
+- 🎨 Modern UI/UX Experiences
+- 🚀 Real-World Digital Solutions
 
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,mysql,android,python,git&theme=dark&perline=2" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,mysql,wordpress,git,github,vscode&theme=dark&perline=2" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-0891B2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-7B2FF7?style=for-the-badge" />
 
 </td>
 </tr>
@@ -87,112 +87,107 @@ I love writing clean code, developing practical solutions, and continuously impr
 
 ---
 
-<!-- ===================== TECHNOLOGY STACK ===================== -->
+<!-- TECHNOLOGY STACK -->
 
-<h2 align="center">◈ TECHNOLOGY ARSENAL</h2>
+<h2 align="center">✦ TECHNOLOGY ARSENAL</h2>
 
 <div align="center">
 
-*The technologies and tools I use to bring ideas to life.*
+*Technologies and tools I use to bring ideas to life.*
 
 <br/>
 
-### 💻 Programming Languages
+### 💻 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=php,js,python,cpp&theme=dark" />
-
-<br/><br/>
-
-### 🎨 Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&theme=dark" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" />
 
 <br/><br/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php&theme=dark" />
 
 <br/><br/>
 
-### 🗄️ Database Technologies
+### 🗄️ Database Management
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,oracle&theme=dark" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
 <br/><br/>
 
-### 📱 Mobile Development
+### 🌐 CMS & Website Platforms
 
-<img src="https://skillicons.dev/icons?i=android&theme=dark" />
+<img src="https://skillicons.dev/icons?i=wordpress&theme=dark" />
 
 <br/><br/>
 
 ### 🔧 Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,wordpress&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-<!-- ===================== WHAT I CREATE ===================== -->
+<!-- WHAT I CREATE -->
 
-<h2 align="center">◈ WHAT I CREATE</h2>
+<h2 align="center">✦ WHAT I CREATE</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Web Development
+### 🌐 Website Development
 
-Building modern, responsive, and functional websites with beautiful user experiences.
+Building modern, responsive, and user-friendly websites.
 
-- Responsive Websites
-- Full-Stack Applications
-- PHP & Laravel Solutions
-- WordPress Development
-- Custom Web Solutions
+- Business Websites
+- Portfolio Websites
+- School & College Websites
+- Restaurant Websites
+- Website Redesign
+- WordPress Websites
 
 </td>
 <td width="50%" valign="top">
 
-### 📱 Mobile Development
+### 📱 Mobile Application Development
 
-Exploring mobile application development and creating useful digital experiences.
+Exploring and developing practical mobile application experiences.
 
-- Android Development
-- Mobile Application Design
+- Mobile Application Interfaces
 - User-Friendly Experiences
 - Application Functionality
-- Continuous Learning
+- Modern App Concepts
+- Continuous Improvement
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ Backend Engineering
+### ⚡ Backend & Database Solutions
 
-Creating functional application logic and reliable database-driven solutions.
+Developing database-driven applications and management systems.
 
-- Backend Development
-- Database Management
-- Application Architecture
-- Server-Side Programming
-- Custom Functionality
+- PHP Development
+- MySQL Database Management
+- Admin Dashboards
+- Management Systems
+- Custom Web Applications
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 Creative Problem Solving
+### 🛒 Business & E-Commerce Solutions
 
-Turning challenges into opportunities through technology and innovation.
+Helping businesses establish and improve their digital presence.
 
-- Real-World Solutions
-- Creative Thinking
-- Learning New Technologies
-- Software Development
-- Digital Innovation
+- E-Commerce Websites
+- Online Business Presence
+- Booking Systems
+- Website Maintenance
+- Responsive Web Design
 
 </td>
 </tr>
@@ -200,35 +195,57 @@ Turning challenges into opportunities through technology and innovation.
 
 ---
 
-<!-- ===================== GITHUB ANALYTICS ===================== -->
+<!-- FEATURED PROJECTS -->
+
+<h2 align="center">✦ FEATURED PROJECTS</h2>
 
 <div align="center">
 
-<h2>◈ GITHUB ANALYTICS</h2>
+### 🚧 FPRS — Faisalabad Pothole Reporting System
 
-<p><i>A snapshot of my coding journey and development activity.</i></p>
+A web-based reporting and management system designed to help users report and track pothole issues while administrators manage submitted reports.
+
+**Technologies:** HTML, CSS, JavaScript, PHP, MySQL
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iam-isaar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&rank_icon=github" alt="GitHub Stats"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-isaar&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=iam-isaar&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8" alt="GitHub Streak"/>
+<a href="https://github.com/iam-isaar">
+<img src="https://img.shields.io/badge/VIEW-MY%20GITHUB%20PROJECTS-7B2FF7?style=for-the-badge&logo=github&logoColor=white" alt="View Projects"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ===================== LAST YEAR CONTRIBUTIONS ===================== -->
+<!-- GITHUB ANALYTICS -->
 
 <div align="center">
 
-<h2>◈ CONTRIBUTIONS IN THE LAST YEAR</h2>
+<h2>✦ GITHUB ANALYTICS</h2>
 
-<p><i>Tracking my progress, consistency, and coding journey.</i></p>
+<p><i>A snapshot of my coding journey and development activity.</i></p>
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iam-isaar&show_icons=true&hide_border=true&bg_color=080711&title_color=C084FC&icon_color=A855F7&text_color=FFFFFF&rank_icon=github" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iam-isaar&layout=compact&hide_border=true&bg_color=080711&title_color=C084FC&text_color=FFFFFF" alt="Top Languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=iam-isaar&hide_border=true&background=080711&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<!-- CONTRIBUTION ACTIVITY -->
+
+<div align="center">
+
+<h2>✦ CONTRIBUTION ACTIVITY</h2>
+
+<p><i>Every contribution represents progress, consistency, and learning.</i></p>
 
 <br/>
 
@@ -240,61 +257,74 @@ Turning challenges into opportunities through technology and innovation.
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iam-isaar&theme=github_dark" alt="Contribution Statistics"/>
 
-</div>
-
----
-
-<!-- ===================== CONTRIBUTION ACTIVITY ===================== -->
-
-
-
-### 🔥 Contribution Streak
-
-<img width="90%" src="https://streak-stats.demolab.com?user=iam-isaar&theme=transparent&hide_border=true&background=020617&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Contribution Streak"/>
-
 <br/><br/>
 
-### 📅 GitHub Contribution Calendar
-
-<img width="100%" src="https://ghchart.rshah.org/38BDF8/iam-isaar" alt="GitHub Contribution Calendar"/>
+<img width="100%" src="https://ghchart.rshah.org/7B2FF7/iam-isaar" alt="GitHub Contribution Calendar"/>
 
 <br/>
 
-<sub>Keep coding. Keep creating. Keep growing. 💙</sub>
+<sub>Keep coding. Keep creating. Keep growing. 💜</sub>
 
 </div>
 
 ---
 
-<!-- ===================== CONNECT WITH ME ===================== -->
+<!-- CURRENT GOALS -->
+
+<h2 align="center">✦ CURRENTLY FOCUSED ON</h2>
+
+| 🚀 Area | 🎯 Focus |
+|:---|:---|
+| Web Development | Building modern full-stack websites |
+| Backend Development | Improving PHP and database skills |
+| Mobile Development | Exploring mobile application development |
+| UI/UX | Creating better digital experiences |
+| Projects | Building practical real-world solutions |
+| Learning | Exploring modern development technologies |
+
+---
+
+<!-- CONNECT WITH ME -->
 
 <div align="center">
 
-<h2>◈ LET'S CONNECT</h2>
+<h2>✦ LET'S CONNECT</h2>
 
-### Let's collaborate, share ideas, and build something extraordinary.
+### Let's collaborate, share ideas, and build something amazing together.
 
 <br/>
 
 <a href="https://linkedin.com/in/iam-isaar">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://github.com/iam-isaar">
 <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
+<a href="mailto:isaar.contect@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-Contact%20Me-C084FC?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
+
+<a href="https://wa.me/923286549026">
+<img src="https://img.shields.io/badge/WHATSAPP-Let's%20Talk-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+
 <br/><br/>
+
+**📧 Email:** isaar.contect@gmail.com
+
+**📱 WhatsApp:** +92 328 6549026
 
 </div>
 
 ---
 
-<!-- ===================== SIGNATURE FOOTER ===================== -->
+<!-- FOOTER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:1E3A8A,100:020617&height=150&section=footer&text=KEEP%20BUILDING.%20KEEP%20INNOVATING.&fontSize=24&fontColor=FFFFFF&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080711,40:581C87,75:7B2FF7,100:C084FC&height=150&section=footer&text=KEEP%20BUILDING.%20KEEP%20INNOVATING.&fontSize=23&fontColor=FFFFFF&animation=fadeIn" />
 
 <br/>
 
@@ -302,6 +332,6 @@ Turning challenges into opportunities through technology and innovation.
 
 **`< Code. Create. Innovate. Repeat. />`**
 
-<sub>Thanks for visiting my GitHub profile. Have an amazing day! 💙</sub>
+<sub>Thanks for visiting my GitHub profile. Have an amazing day! 💜</sub>
 
 </div>
